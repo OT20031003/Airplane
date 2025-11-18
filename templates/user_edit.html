@@ -1,0 +1,25 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>お客様情報編集</title>
+  </head>
+  <body>
+    <h1>お客様情報編集</h1>
+
+    <p>
+      <form method="POST"
+            action="{{url_for('user_edit_update', id=passenger.id)}}">
+        氏名: <input type="text" name="name"><br>
+        email: <input type="text" name="email"><br>
+        電話番号: <input type="text" name="phone_number"><br>
+        パスポート番号: <input type="text" name="passport_number"><br>
+        国籍: <input type="text" name="nationality"><br>
+        <input type="submit" value="決定">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('customer')}}">メニュー画面へ</a><br>
+    </p>
+  </body>
+</html>

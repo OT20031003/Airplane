@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>チケット編集</title>
+</head>
+<body>
+    <h1>チケット編集</h1>
+    <form method="POST" action="{{ url_for('ticket_edit_execute', flight_id=ticket.flight_id, passenger_id=ticket.passenger_id) }}">
+        便ID: {{ ticket.flight_id }}<br>
+        乗客ID: {{ ticket.passenger_id }}<br>
+        席番号: <input type="text" name="seat_number" value="{{ ticket.seat_number }}"><br>
+        <input type="submit" value="更新">
+    </form>
+
+    <p>
+        <a href="{{ url_for('tickets') }}">チケット一覧</a><br>
+    </p>
+</body>
+</html>

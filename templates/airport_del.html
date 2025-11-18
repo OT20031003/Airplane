@@ -1,0 +1,21 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>空港削除</title>
+  </head>
+  <body>
+    <h1>空港削除</h1>
+
+    <p>
+      本当に削除しますか？<br>
+      <form method="POST" action="{{url_for('airport_del_execute', code=code)}}">
+        <input type="submit" value="削除実行">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('airports')}}">空港一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

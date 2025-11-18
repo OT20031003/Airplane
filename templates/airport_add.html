@@ -1,0 +1,23 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>空港追加</title>
+  </head>
+  <body>
+    <h1>空港追加</h1>
+
+    <p>
+      <form method="POST" action="{{url_for('airport_add_execute')}}">
+        空港コード: <input type="text" name="code"><br>
+        空港名: <input type="text" name="name"><br>
+        国: <input type="text" name="country"><br>
+        <input type="submit" value="追加">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('airports')}}">空港一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

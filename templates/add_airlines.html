@@ -1,0 +1,23 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>航空会社追加</title>
+  </head>
+  <body>
+    <h1>航空会社追加</h1>
+
+    <p>
+      <form method="POST" action="{{url_for('airline_add_execute')}}">
+        航空会社コード: <input type="text" name="id"><br>
+        航空会社名: <input type="text" name="name"><br>
+        国: <input type="text" name="country"><br>
+        <input type="submit" value="追加">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('airlines')}}">航空会社一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

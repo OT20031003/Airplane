@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ログイン</title>
+</head>
+<body>
+    <h1>開発者ログインページ</h1>
+    <form action="/developer_login" method="post">
+        
+        <label for="password">パスワード:</label>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <input type="submit" value="ログイン">
+    </form>
+    <p>
+        <a href="{{url_for('index')}}">入口のページ</a>
+    </p>
+</body>
+</html>

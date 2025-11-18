@@ -1,0 +1,25 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>便詳細</title>
+  </head>
+  <body>
+    <h1>便詳細</h1>
+
+    <p>
+      便ID: {{flight.id}}<br>
+      飛行機ID: {{flight.airplane_id}}<br>
+      離陸空港コード: {{flight.departure_airport_code}}<br>
+      着陸空港コード: {{flight.arrival_airport_code}}<br>
+      出発日: {{flight.departure_date}}<br>
+      出発時間: {{flight.departure_time}}<br>
+      着陸日: {{flight.arrival_date}}<br>
+      着陸時間: {{flight.arrival_time}}<br>
+      値段: {{flight.price}}
+    </p>
+
+    <p>
+      <a href="{{url_for('customer')}}">メニュー画面へ</a>
+    </p>
+  </body>
+</html>

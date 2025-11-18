@@ -1,0 +1,21 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>お客様削除</title>
+  </head>
+  <body>
+    <h1>お客様削除</h1>
+
+    <p>
+      本当に削除しますか？<br>
+      <form method="POST" action="{{url_for('passenger_del_execute', id=id)}}">
+        <input type="submit" value="削除実行">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('passengers')}}">お客様一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

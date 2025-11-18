@@ -1,0 +1,26 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>便一覧</title>
+  </head>
+  <body>
+    <h1>便一覧</h1>
+    
+    {% for flight in e_list %}
+    <p>
+      便ID: {{flight.id}}<br>
+      離陸空港: {{flight.departure_airport_code}}<br>
+      着陸空港: {{flight.arrival_airport_code}}<br>
+      出発日: {{flight.departure_date}}<br>
+      出発時間: {{flight.departure_time}}<br>
+      着陸日: {{flight.arrival_date}}<br>
+      着陸時間: {{flight.arrival_time}}<br>
+      値段: {{flight.price}}<br>
+      <a href="{{url_for('user_add_ticket', flight_id=flight.id)}}">予約</a>
+    </p>
+    {% endfor %}
+    <p>
+      <a href="{{url_for('user_flight_search')}}">検索画面に戻る</a>
+    </p>
+  </body>
+</html>

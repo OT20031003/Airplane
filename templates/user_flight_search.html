@@ -1,0 +1,20 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>チケット検索</title>
+  </head>
+  <body>
+    <h1>チケット検索</h1>
+    <p>
+      <form method="POST" action="{{url_for('user_flight_filtered')}}">
+        出発空港コード: <input type="text" name="name_filter"><br>
+        目的地空港コード: <input type="text" name="arrival_airport"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+    <p>
+      <a href="{{url_for('customer')}}">メニュー画面へ</a>
+    </p>
+  </body>
+</html>

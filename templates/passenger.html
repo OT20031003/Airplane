@@ -1,0 +1,24 @@
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>お客様詳細</title>
+    </head>
+    <body>
+        <h1>お客様詳細</h1>
+        <p>
+            お客様番号: {{passenger.id}} <br>
+            氏名: {{passenger.name}} <br>
+            email: {{passenger.email}} <br>
+            電話番号: {{passenger.phone_number}} <br>
+            パスポート番号: {{passenger.passport_number}} <br>
+            国籍: {{passenger.nationality}} 
+        </p>
+        <p>
+            <a href="{{url_for('passenger_del', id=passenger.id)}}">削除</a>
+        </p>
+        <p>
+            <a href="{{url_for('passengers')}}">お客様一覧</a>
+            <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+        </p>
+    </body>
+</html>

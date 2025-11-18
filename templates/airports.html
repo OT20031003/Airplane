@@ -1,0 +1,32 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>空港一覧</title>
+  </head>
+  <body>
+    <h1>空港一覧</h1>
+    <p>
+        <a href="{{url_for('airport_add')}}">空港追加</a>
+    </p>
+    <p>
+      <form method="POST" action="{{url_for('airports_filtered')}}">
+        空港名: <input type="text" name="name_filter"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+
+    {% for airport in e_list %}
+    <p>
+      空港コード: {{airport.code}}<br>
+      空港名: {{airport.name}}<br>
+      国: {{airport.country}}<br>
+      <a href="{{url_for('airport_del', code=airport.code)}}">削除</a>
+    </p>
+    {% endfor %}
+
+    <p>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

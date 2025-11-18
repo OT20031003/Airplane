@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ログイン</title>
+</head>
+<body>
+    <h1>ログインページ</h1>
+    <form action="/login_customer" method="post">
+        <label for="username">ユーザー名:</label>
+        <input type="text" name="username" id="username" required>
+        <br>
+        <label for="password">パスワード:</label>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <input type="submit" value="ログイン">
+    </form>
+    <p>
+        <a href="{{url_for('register')}}">新規登録</a>
+    </p>
+    <p>
+        <a href="{{url_for('index')}}">入口のページ</a>
+    </p>
+</body>
+</html>

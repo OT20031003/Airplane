@@ -1,0 +1,24 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>追加</title>
+  </head>
+  <body>
+    <h1>飛行機追加</h1>
+
+    <p>
+      <form method="POST" action="{{url_for('airplane_add_execute')}}">
+        飛行機ID: <input type="text" name="id"><br>
+        製造年: <input type="text" name="year_of_manufacture"><br>
+        飛行機機種ID: <input type="text" name="model_id"><br>
+        航空会社ID: <input type="text" name="airline_id"><br>
+        <input type="submit" value="追加">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('airplanes')}}">飛行機一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

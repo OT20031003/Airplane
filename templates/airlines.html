@@ -1,0 +1,33 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>航空会社一覧</title>
+  </head>
+  <body>
+    <h1>航空会社一覧</h1>
+    <p>
+        <a href="{{url_for('add_airlines')}}">航空会社追加</a>
+    </p>
+    <p>
+      <form method="POST" action="{{url_for('airlines_filterd')}}">
+        航空会社名: <input type="text" name="name_filter"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+    
+
+    {% for airline in e_list %}
+    <p>
+      航空会社コード: {{airline.id}}<br>
+      航空会社名: {{airline.name}}<br>
+      国: {{airline.country}} <br>
+      <a href="{{url_for('airline_del', id=airline.id)}}">削除</a>
+    </p>
+    {% endfor %}
+
+    <p>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

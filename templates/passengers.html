@@ -1,0 +1,33 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>お客様一覧</title>
+  </head>
+  <body>
+    <h1>お客様一覧</h1>
+    <p>
+      <a href="{{url_for('passenger_add')}}">お客様追加</a>
+    </p>
+    <p>
+      <form method="POST" action="{{url_for('passengers_filterd')}}">
+        氏名: <input type="text" name="name_filter"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+    
+
+    {% for passenger in e_list %}
+    <p>
+      お客様番号: {{passenger.id}}<br>
+      氏名: {{passenger.name}}<br>
+      email: {{passenger.email}} <br>
+      <a href="{{url_for('passenger', id=passenger.id)}}">詳細</a>
+    </p>
+    {% endfor %}
+
+    <p>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

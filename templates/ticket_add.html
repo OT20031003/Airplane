@@ -1,0 +1,23 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>チケット追加</title>
+  </head>
+  <body>
+    <h1>チケット追加</h1>
+
+    <p>
+      <form method="POST" action="{{url_for('ticket_add_execute')}}">
+        便ID: <input type="text" name="flight_id"><br>
+        乗客ID: <input type="text" name="passenger_id"><br>
+        席番号: <input type="text" name="seat_number"><br>
+        <input type="submit" value="追加">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('tickets')}}">チケット一覧</a><br>
+      <a href="{{url_for('index')}}">入口のページ</a>
+    </p>
+  </body>
+</html>

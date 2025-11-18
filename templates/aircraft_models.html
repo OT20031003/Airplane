@@ -1,0 +1,32 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>飛行機機種一覧</title>
+  </head>
+  <body>
+    <h1>飛行機機種一覧</h1>
+    <p>
+      <a href="{{url_for('aircraft_models_add')}}">飛行機機種追加</a>
+    </p>
+    <p>
+      <form method="POST" action="{{url_for('aircraft_models_filterd')}}">
+        飛行機機種名: <input type="text" name="name_filter"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+    
+
+    {% for aircraftmodel in e_list %}
+    <p>
+      飛行機機種ID: {{aircraftmodel.id}}<br>
+      名前: {{aircraftmodel.name}}<br>
+      <a href="{{url_for('aircraft_models_del', id=aircraftmodel.id)}}">削除</a>
+    </p>
+    {% endfor %}
+
+    <p>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>便追加</title>
+  </head>
+  <body>
+    <h1>便追加</h1>
+    <p>
+      <form method="POST" action="{{url_for('flight_add_execute')}}">
+        便ID: <input type="text" name="id"><br>
+        飛行機ID: <input type="text" name="airplane_id"><br>
+        離陸空港コード: <input type="text" name="departure_airport_code"><br>
+        着陸空港コード: <input type="text" name="arrival_airport_code"><br>
+        出発日: <input type="date" name="departure_date"><br>
+        出発時間: <input type="time" name="departure_time"><br>
+        着陸日: <input type="date" name="arrival_date"><br>
+        着陸時間: <input type="time" name="arrival_time"><br>
+        値段: <input type="text" name="price"><br> 
+        <input type="submit" value="追加">
+      </form>
+    </p>
+
+    <p>
+      <a href="{{url_for('flights')}}">便一覧</a><br>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

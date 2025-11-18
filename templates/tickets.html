@@ -1,0 +1,34 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>チケット一覧</title>
+  </head>
+  <body>
+    <h1>チケット一覧</h1>
+    <p>
+        <a href="{{url_for('ticket_add')}}">チケット追加</a>
+    </p>
+    <p>
+      <form method="POST" action="{{url_for('tickets_filtered')}}">
+        乗客ID: <input type="text" name="name_filter"><br>
+        <input type="submit" value="絞り込む"><br>
+        （ワイルドカード文字として%が使えます）
+      </form>
+    </p>
+
+    {% for ticket in e_list %}
+    <p>
+      便ID: {{ticket.flight_id}}
+      <a href="{{url_for('flight', id = ticket.flight_id)}}">便詳細</a><br>
+      乗客ID: {{ticket.passenger_id}}<br>     
+      席番号: {{ticket.seat_number}}<br>
+      <a href="{{url_for('ticket_edit', flight_id=ticket.flight_id, passenger_id=ticket.passenger_id)}}">編集</a>
+      <a href="{{url_for('ticket_del', flight_id=ticket.flight_id, passenger_id=ticket.passenger_id)}}">削除</a>
+    </p>
+    {% endfor %}
+
+    <p>
+      <a href="{{url_for('developer')}}">開発者ページトップへ</a>
+    </p>
+  </body>
+</html>

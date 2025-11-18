@@ -1,0 +1,20 @@
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>チケット予約</title>
+  </head>
+  <body>
+    <h1>チケット予約</h1>
+
+    <p>
+      本当に予約しますか？<br>
+      <form method="POST" action="{{url_for('user_add_ticket_execute', flight_id=flight_id,)}}">
+        <input type="submit" value="予約実行">
+      </form>
+    </p>
+    <p>
+      <a href="{{url_for('user_flight_search')}}">便検索に戻る</a><br>
+      <a href="{{url_for('customer')}}">メニュー画面へ</a>
+    </p>
+  </body>
+</html>
